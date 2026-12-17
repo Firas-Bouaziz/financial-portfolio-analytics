@@ -1,0 +1,25 @@
+# Environnement virtuel (recréable avec requirements.txt)
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Caches des outils de développement
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données téléchargées (régénérables à partir du code)
+data/
+
+# Paramètres locaux de l'éditeur
+.vscode/
+
+# Variables d'environnement et secrets
+.env

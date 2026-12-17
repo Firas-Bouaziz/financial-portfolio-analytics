@@ -1,0 +1,14 @@
+# Inclut toutes les dépendances de l'application
+-r requirements.txt
+
+# --- Tests ---
+pytest==9.2.0
+pytest-cov==7.1.0
+
+# --- Qualité du code ---
+ruff==0.17.7
+mypy==2.5.0
+pre-commit==4.7.0
+
+# --- Notebooks Jupyter dans VS Code ---
+ipykernel==7.4.0
