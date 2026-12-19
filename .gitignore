@@ -23,3 +23,8 @@ data/
 
 # Variables d'environnement et secrets
 .env
+
+# Fichiers générés lors de l'installation du paquet
+*.egg-info/
+build/
+dist/

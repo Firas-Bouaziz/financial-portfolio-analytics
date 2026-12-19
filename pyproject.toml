@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-analytics"
+version = "0.1.0"
+description = "Financial portfolio analytics: performance, risk and optimization of equity portfolios."
+requires-python = ">=3.12"
+authors = [{ name = "Firas Bouaziz" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
