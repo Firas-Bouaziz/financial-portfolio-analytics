@@ -1,0 +1,6 @@
+# Fins de ligne : LF pour tous les fichiers texte (standard Linux / CI)
+* text=auto eol=lf
+
+# Fichiers binaires : ne jamais modifier
+*.png binary
+*.jpg binary
