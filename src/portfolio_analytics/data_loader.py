@@ -77,9 +77,7 @@ def validate_inputs(
     return cleaned, start_ts, end_ts
 
 
-def download_prices(
-    tickers: list[str], start: pd.Timestamp, end: pd.Timestamp
-) -> pd.DataFrame:
+def download_prices(tickers: list[str], start: pd.Timestamp, end: pd.Timestamp) -> pd.DataFrame:
     """Télécharge les prix de clôture ajustés depuis Yahoo Finance.
 
     Les tickers pour lesquels aucune donnée n'est reçue sont ignorés

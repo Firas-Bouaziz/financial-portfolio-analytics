@@ -173,7 +173,8 @@ def test_load_prices_uses_cache_on_second_call(monkeypatch, tmp_path):
     second = load_prices(["AAPL"], "2024-01-01", "2024-01-10", cache_dir=tmp_path)
 
     assert calls["count"] == 1  # un seul téléchargement : le 2e appel a lu le cache
-    pd.testing.assert_frame_equal(first, second, check_freq=False)  
+    pd.testing.assert_frame_equal(first, second, check_freq=False)
+
 
 def test_validate_inputs_rejects_blank_ticker():
     with pytest.raises(ValueError):
@@ -188,4 +189,4 @@ def test_download_prices_handles_flat_columns(monkeypatch):
 
     prices = download_prices(["AAPL"], START, END)
 
-    assert list(prices.columns) == ["AAPL"]    
+    assert list(prices.columns) == ["AAPL"]

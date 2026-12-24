@@ -15,3 +15,27 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["notebooks"]  # notebooks d'exploration : non contrôlés
+
+[tool.ruff.lint]
+select = [
+    "E",    # erreurs de style (pycodestyle)
+    "W",    # avertissements de style
+    "F",    # erreurs logiques (pyflakes) : imports ou variables inutilisés...
+    "I",    # tri des imports (isort)
+    "B",    # pièges courants (bugbear)
+    "UP",   # syntaxe Python moderne (pyupgrade)
+    "N",    # conventions de nommage (pep8-naming)
+    "SIM",  # simplifications possibles
+    "BLE",  # interdiction des "except Exception" non justifiés
+]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["src"]
+disallow_untyped_defs = true
+ignore_missing_imports = true
